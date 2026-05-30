@@ -1,0 +1,52 @@
+
+
+https://parterra.ru/popup/load/citySelectNew/?q=%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&term=%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&_type=query
+
+https://parterra.ru/utils/?action=set_user_location&latitude=55.159902&longitude=61.402554&city=%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&redirect=y&mod_html=&kladr=7400000100000
+
+https://parterra.ru/utils/?action=set_user_location&city=%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&redirect=n
+
+
+
+https://parterra.ru/utils/?
+"action": "set_user_location"
+"city" : "Челябинск"
+"redirect" : "y"
+
+
+https://parterra.ru/search/?text=GD30-25-50XC&q=&t=d
+
+
+https://parterra.ru/search/?
+text=GD30-25-50XC
+q=
+t=d
+
+
+https://parterra.ru/popup/load/citySelectNew/?q=%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&term=%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&_type=query
+
+# url = "https://parterra.ru/"
+    # api = "utils/"
+    # data = {
+    #     "action": "set_user_location",
+    #     "city": "Челябинск",
+    #     "redirect": "y",
+    # }
+    # urn = url+api+"?"+urllib.parse.urlencode(data)
+    # # driver = webdriver.Chrome()
+    # # driver.get(url)
+    # # response = requests.get(url=urn)
+    # # driver.
+    # # # driver.get(urn)
+    # print(urn)
+
+
+RF11293004 выбор опций???
+
+MB00233041 авто???
+
+
+
+
+
+
